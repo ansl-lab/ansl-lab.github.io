@@ -52,6 +52,7 @@ html[data-theme="dark"] body:has(.lab-home) {
 
   h3 {
     font-size: 1.18rem;
+    font-weight: 600;
     margin-bottom: 0.35rem;
     color: var(--global-text-color);
   }
@@ -60,27 +61,21 @@ html[data-theme="dark"] body:has(.lab-home) {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 1.5rem 3rem;
+    padding: 0;
+    list-style: square;
+
+    li {
+      margin-left: 1.2rem;
+      padding-left: 0.2rem;
+    }
+
+    li::marker {
+      color: var(--global-theme-color);
+      font-size: 1.15rem;
+    }
 
     p {
       margin-bottom: 0;
-    }
-  }
-
-  #research-projects {
-    dl {
-      display: grid;
-      grid-template-columns: 1fr auto;
-      gap: 1rem 2rem;
-    }
-
-    dt {
-      color: var(--global-text-color);
-      font-weight: 500;
-    }
-
-    dd {
-      margin: 0;
-      color: var(--global-theme-color);
     }
   }
 
@@ -95,16 +90,6 @@ html[data-theme="dark"] body:has(.lab-home) {
   }
 
   @media (max-width: 767px) {
-    #research-projects dl {
-      grid-template-columns: 1fr;
-      gap: 0.25rem;
-
-      dd {
-        margin-bottom: 0.75rem;
-        font-size: 0.9rem;
-      }
-    }
-
     .lab-grid {
       grid-template-columns: 1fr;
     }

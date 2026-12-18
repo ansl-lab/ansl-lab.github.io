@@ -16,36 +16,24 @@ announcements:
 
   <section id="research">
     <h2>Research Areas</h2>
-    <div class="lab-grid">
-      <div>
+    <ul class="lab-grid">
+      <li>
         <h3>Efficient AI Systems</h3>
         <p>LLM inference, KV cache compression, token pruning, and on-device AI</p>
-      </div>
-      <div>
+      </li>
+      <li>
         <h3>Multimodal Intelligence</h3>
         <p>Vision-language models, video understanding, speech and audio processing</p>
-      </div>
-      <div>
+      </li>
+      <li>
         <h3>AI for Creative Media &amp; Security</h3>
         <p>AI-assisted music post-production, deepfake detection and prevention</p>
-      </div>
-      <div>
+      </li>
+      <li>
         <h3>Applied AI &amp; Signal Processing</h3>
         <p>Industrial anomaly detection, neural codecs, and AI-native communications</p>
-      </div>
-    </div>
-  </section>
-
-  <section id="research-projects">
-    <h2>Research Projects</h2>
-    <dl>
-      <dt>Developing models to detect abnormal grain growth (AGG) and cracks in carburized steel</dt>
-      <dd>Korea Institute of Materials Science</dd>
-      <dt>Advising on the development of X-ray image stitching software</dt>
-      <dd>Pohang Accelerator Laboratory</dd>
-      <dt>Reducing memory use in long-context LLM inference through adaptive KV cache restoration</dt>
-      <dd>National Research Foundation of Korea</dd>
-    </dl>
+      </li>
+    </ul>
   </section>
 
   <section>

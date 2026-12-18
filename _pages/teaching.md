@@ -4,7 +4,7 @@ permalink: /teaching/
 title: Teaching
 description: Courses taught at Sookmyung Women's University.
 nav: true
-nav_order: 4
+nav_order: 5
 ---
 
 <section class="teaching-term">

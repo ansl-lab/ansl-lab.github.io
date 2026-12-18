@@ -1,0 +1,15 @@
+<ul class="row list-unstyled">
+  {% for student in include.members %}
+    <li class="col-sm-4 mb-4 text-center">
+      <img
+        src="{{ student.photo | default: '/assets/img/ansl/noonsong.png' | relative_url }}"
+        class="rounded mb-3{% unless student.photo %} bg-white p-3{% endunless %}"
+        width="148"
+        height="190"
+        style="object-fit: {% if student.photo %}cover{% else %}contain{% endif %}"
+        alt=""
+      >
+      <p class="h5">{{ student.name | escape }}</p>
+    </li>
+  {% endfor %}
+</ul>

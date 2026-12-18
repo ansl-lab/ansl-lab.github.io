@@ -5,8 +5,13 @@ permalink: /people/
 title: People
 nav: true
 nav_order: 2
-undergraduates:
-  - name: Yerin Tak
-  - name: Riwon Kim
-  - name: Yeonwoo Na
+children:
+  - title: Principal Investigator
+    permalink: /professor/
+  - title: Graduate Students
+    permalink: /people/graduate/
+  - title: Undergraduate Students
+    permalink: /people/undergraduate/
+  - title: Alumni
+    permalink: /people/alumni/
 ---

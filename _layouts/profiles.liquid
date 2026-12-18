@@ -1,49 +1,51 @@
 ---
 layout: page
 ---
-<section>
-  <h2 class="h4 mb-4">Principal Investigator</h2>
-  <div class="d-flex flex-column flex-sm-row align-items-start">
-    <img
-      class="rounded mr-sm-4 mb-3"
-      src="{{ '/assets/img/prof_shin.jpeg' | relative_url }}"
-      width="148"
-      height="190"
-      alt="Seungjun Shin"
-    >
-    <div>
-      <h3 class="h5 font-weight-bold">Seungjun Shin <span lang="ko">(신승준)</span></h3>
-      <p class="mb-2">
-        Assistant Professor<br>
-        Division of Artificial Intelligence Engineering<br>
-        Sookmyung Women’s University
-      </p>
-      <p class="mb-2"><a href="mailto:seungjun@sookmyung.ac.kr">seungjun@sookmyung.ac.kr</a></p>
-      <a href="{{ '/professor/' | relative_url }}">Full Profile</a>
-      · <a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a> ·
-      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
-    </div>
-  </div>
-</section>
-
-{% if page.undergraduates.size > 0 %}
-  <hr class="my-4">
+{% if page.group %}
+  {% assign members = site.data.people[page.group] %}
+  {% if members.size > 0 %}
+    {% include member-list.liquid members=members %}
+  {% else %}
+    <p>No {{ page.title | downcase }} are listed yet.</p>
+  {% endif %}
+  <a href="{{ '/people/' | relative_url }}">← All people</a>
+{% else %}
   <section>
-    <h2 class="h4 mb-4">Undergraduate Researchers</h2>
-    <ul class="row list-unstyled">
-      {% for student in page.undergraduates %}
-        <li class="col-sm-4 mb-4 text-center">
-          <img
-            src="{{ student.photo | default: '/assets/img/ansl/noonsong.png' | relative_url }}"
-            class="rounded mb-3{% unless student.photo %} bg-white p-3{% endunless %}"
-            width="148"
-            height="190"
-            style="object-fit: {% if student.photo %}cover{% else %}contain{% endif %}"
-            alt=""
-          >
-          <h3 class="h5">{{ student.name | escape }}</h3>
-        </li>
-      {% endfor %}
-    </ul>
+    <h2 class="h4 mb-4">Principal Investigator</h2>
+    <div class="d-flex flex-column flex-sm-row align-items-start">
+      <img
+        class="rounded mr-sm-4 mb-3"
+        src="{{ '/assets/img/prof_shin.jpeg' | relative_url }}"
+        width="148"
+        height="190"
+        alt="Seungjun Shin"
+      >
+      <div>
+        <h3 class="h5 font-weight-bold">Seungjun Shin <span lang="ko">(신승준)</span></h3>
+        <p class="mb-2">
+          Assistant Professor<br>
+          Division of Artificial Intelligence Engineering<br>
+          Sookmyung Women’s University
+        </p>
+        <p class="mb-2"><a href="mailto:seungjun@sookmyung.ac.kr">seungjun@sookmyung.ac.kr</a></p>
+        <a href="{{ '/professor/' | relative_url }}">Full Profile</a>
+        · <a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a> ·
+        <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
+      </div>
+    </div>
   </section>
+
+  {% for child in page.children offset: 1 %}
+    {% assign group = child.permalink | split: '/' | last %}
+    {% assign members = site.data.people[group] %}
+    {% if members.size > 0 %}
+      <hr class="my-4">
+      <section>
+        <h2 class="h4 mb-4">
+          <a href="{{ child.permalink | relative_url }}">{{ child.title }}</a>
+        </h2>
+        {% include member-list.liquid members=members %}
+      </section>
+    {% endif %}
+  {% endfor %}
 {% endif %}

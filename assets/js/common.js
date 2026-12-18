@@ -1,3 +1,34 @@
+// Keep People navigable while offering direct access to each group.
+const peopleNav = document.querySelector(".people-nav");
+if (peopleNav) {
+  const toggle = peopleNav.querySelector(".people-toggle");
+  const submenu = peopleNav.querySelector(".people-submenu");
+  const setOpen = (open) => toggle.setAttribute("aria-expanded", String(open));
+
+  peopleNav.addEventListener("pointerenter", (event) => {
+    if (event.pointerType === "mouse") setOpen(true);
+  });
+  peopleNav.addEventListener("pointerleave", () => {
+    if (!peopleNav.contains(document.activeElement)) setOpen(false);
+  });
+  toggle.addEventListener("click", () => {
+    if (toggle.getAttribute("aria-expanded") === "true") setOpen(false);
+    else setOpen(true);
+  });
+  peopleNav.addEventListener("focusout", (event) => {
+    if (!peopleNav.contains(event.relatedTarget)) setOpen(false);
+  });
+  document.addEventListener("pointerdown", (event) => {
+    if (!peopleNav.contains(event.target)) setOpen(false);
+  });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && toggle.getAttribute("aria-expanded") === "true") {
+      if (submenu.contains(document.activeElement)) toggle.focus();
+      setOpen(false);
+    }
+  });
+}
+
 $(document).ready(function () {
   // add toggle functionality to abstract, award and bibtex buttons
   $("a.abstract").click(function () {

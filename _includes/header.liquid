@@ -60,7 +60,40 @@
           {% assign sorted_pages = site.pages | sort: 'nav_order' %}
           {% for p in sorted_pages %}
             {% if p.nav and p.autogen == null %}
-              {% if p.dropdown %}
+              {% if p.permalink == '/people/' %}
+                <li class="nav-item people-nav{% if page.url == p.url or page.url == '/professor/' or page.group %} active{% endif %}">
+                  <a
+                    class="nav-link"
+                    href="{{ p.url | relative_url }}"
+                    {% if page.url == p.url %}
+                      aria-current="page"
+                    {% endif %}
+                  >
+                    {{- p.title -}}
+                  </a>
+                  <button
+                    type="button"
+                    class="people-toggle"
+                    aria-label="People submenu"
+                    aria-controls="people-submenu"
+                    aria-expanded="false"
+                  ></button>
+                  <ul id="people-submenu" class="people-submenu list-unstyled mb-0">
+                    {% for child in p.children %}
+                      <li>
+                        <a
+                          href="{{ child.permalink | relative_url }}"
+                          {% if page.url == child.permalink %}
+                            aria-current="page"
+                          {% endif %}
+                        >
+                          {{- child.title -}}
+                        </a>
+                      </li>
+                    {% endfor %}
+                  </ul>
+                </li>
+              {% elsif p.dropdown %}
                 {% assign has_active_child = false %}
                 {% for child in p.children %}
                   {% if page.title == child.title %}

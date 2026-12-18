@@ -67,8 +67,9 @@ nav_order: 2
 <br>
 
 ### **Selected Publications**
-1. **S. Shin**, J. Oh, and D. Oh, "**OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference**," *ICML*, 2025.
-2. **S. Shin**, <u>S. Kim</u>, and D. Oh, "**Efficient Neural Video Representation with Temporally Coherent Modulation**," *ECCV*, 2024. <span class="badge badge-warning">Oral</span>
+1. <u>J. Lim</u>, **S. Shin**, and S.-E. Kim, "**NEOPrune: Non-rEconstructible Orthogonal Token Pruning for Omni Modal Models**," *ICLR*, 2027. (J. Lim and S. Shin are co-first authors.)
+2. **S. Shin**, J. Oh, and D. Oh, "**OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference**," *ICML*, 2025.
+3. **S. Shin**, <u>S. Kim</u>, and D. Oh, "**Efficient Neural Video Representation with Temporally Coherent Modulation**," *ECCV*, 2024. <span class="badge badge-warning">Oral</span>
 
 <br>
 

@@ -13,7 +13,7 @@ profile:
       <i class="fa-solid fa-envelope"></i> <a href="mailto:seungjun@sookmyung.ac.kr">seungjun@sookmyung.ac.kr</a><br>
       <i class="fa-solid fa-location-dot"></i> 수련교수회관 314호
     </p>
-selected_papers: true
+# selected_papers: true
 # social: true
 
 announcements:

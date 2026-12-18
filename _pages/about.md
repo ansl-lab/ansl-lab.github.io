@@ -3,7 +3,7 @@ layout: default
 title: About
 permalink: /
 announcements:
-  limit: 5
+  limit: 6
 ---
 
 <div class="lab-home">

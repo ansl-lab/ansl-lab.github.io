@@ -14,7 +14,7 @@ nav_order: 3
 
 <div class="publications">
 
-<p><em>* indicates first author, † indicates corresponding author</em></p>
+<p><small><sup>&#42;</sup> Equal contribution &nbsp; · &nbsp; <sup>†</sup> Corresponding author</small></p>
 
 {% bibliography %}
 

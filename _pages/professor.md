@@ -67,10 +67,12 @@ nav_order: 2
 <br>
 
 ### **Selected Publications**
-1. <u>J. Lim</u><sup>&#42;</sup>, **S. Shin**<sup>&#42;</sup>, and S.-E. Kim<sup>†</sup>, "**NEOPrune: Non-rEconstructible Orthogonal Token Pruning for Omni Modal Models**," *ICLR*, 2027. (<sup>&#42;</sup> Co-first authors, <sup>†</sup> Corresponding author)
-2. C. Baek, **S. Shin**<sup>†</sup>, and K. Kong<sup>†</sup>, "**RestoreKV: Recovering Full-Cache Behavior Under Aggressive Query-Agnostic KV Cache Eviction**," *arXiv preprint* [arXiv:2608.01247](https://arxiv.org/abs/2608.01247), 2026. (<sup>†</sup> Co-corresponding authors) <a class="badge badge-warning" href="https://huggingface.co/spaces/nvidia/kvpress-leaderboard">🏆 1st Place · NVIDIA KVPress</a>
-3. **S. Shin**, J. Oh, and D. Oh, "**OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference**," *ICML*, 2025.
-4. **S. Shin**, <u>S. Kim</u>, and D. Oh, "**Efficient Neural Video Representation with Temporally Coherent Modulation**," *ECCV*, 2024. <span class="badge badge-warning">Oral</span>
+1. J. Lim<sup>&#42;</sup>, **S. Shin**<sup>&#42;</sup>, and S.-E. Kim<sup>†</sup>, "**NEOPrune: Non-rEconstructible Orthogonal Token Pruning for Omni Modal Models**," *ICLR*, 2027.
+2. C. Baek, **S. Shin**<sup>†</sup>, and K. Kong<sup>†</sup>, "**RestoreKV: Recovering Full-Cache Behavior Under Aggressive Query-Agnostic KV Cache Eviction**," *arXiv preprint* [arXiv:2608.01247](https://arxiv.org/abs/2608.01247), 2026. <a class="badge badge-warning" href="https://huggingface.co/spaces/nvidia/kvpress-leaderboard">🏆 1st Place · NVIDIA KVPress</a>
+3. **S. Shin**<sup>†</sup>, J. Oh, and D. Oh, "**OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference**," *ICML*, 2025.
+4. **S. Shin**<sup>&#42;†</sup>, S. Kim<sup>&#42;</sup>, and D. Oh, "**Efficient Neural Video Representation with Temporally Coherent Modulation**," *ECCV*, 2024. <span class="badge badge-warning">Oral</span>
+
+<small><sup>&#42;</sup> Equal contribution &nbsp; · &nbsp; <sup>†</sup> Corresponding author</small>
 
 <br>
 

@@ -1,6 +1,6 @@
 ---
 layout: page
-title: Research Projects
+title: Projects
 permalink: /research-projects/
 nav: true
 nav_order: 4

@@ -20,7 +20,8 @@ layout: page
       </p>
       <p class="mb-2"><a href="mailto:seungjun@sookmyung.ac.kr">seungjun@sookmyung.ac.kr</a></p>
       <a href="{{ '/professor/' | relative_url }}">Full Profile</a>
-      · <a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
+      · <a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a> ·
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
     </div>
   </div>
 </section>
@@ -31,7 +32,15 @@ layout: page
     <h2 class="h4 mb-4">Undergraduate Researchers</h2>
     <ul class="row list-unstyled">
       {% for student in page.undergraduates %}
-        <li class="col-sm-6 col-lg-4 mb-3">
+        <li class="col-sm-4 mb-4 text-center">
+          <img
+            src="{{ student.photo | default: '/assets/img/ansl/noonsong.png' | relative_url }}"
+            class="rounded mb-3{% unless student.photo %} bg-white p-3{% endunless %}"
+            width="148"
+            height="190"
+            style="object-fit: {% if student.photo %}cover{% else %}contain{% endif %}"
+            alt=""
+          >
           <h3 class="h5">{{ student.name | escape }}</h3>
         </li>
       {% endfor %}

@@ -18,6 +18,10 @@ nav_order: 2
     <p style="margin-bottom: 5px;">
       <strong>Email:</strong> <a href="mailto:seungjun@sookmyung.ac.kr">seungjun@sookmyung.ac.kr</a>
     </p>
+    <p style="margin-bottom: 5px;">
+      <a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a> ·
+      <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
+    </p>
     <p>
       <strong>Office:</strong> 수련교수회관 314호, Sookmyung Women's University
     </p>

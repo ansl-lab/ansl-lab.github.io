@@ -1,36 +1,40 @@
 ---
 layout: page
 ---
-<div class="post">
-  <article>
-    {% if page.profiles %}
-      {% for profile in page.profiles %}
-        <hr>
-        <div class="profile float-{% if profile.align == 'left' %}left{% else %}right{% endif %}">
-          {% if profile.image %}
-            {% assign profile_image_path = profile.image | prepend: 'assets/img/' %}
-            {% if profile.image_circular %}
-              {% assign profile_image_class = 'img-fluid z-depth-1 rounded-circle' %}
-            {% else %}
-              {% assign profile_image_class = 'img-fluid z-depth-1 rounded' %}
-            {% endif %}
-            {% capture sizes %}(min-width: {{ site.max_width }}) {{ site.max_width | minus: 30 | times: 0.3}}px, (min-width: 576px) 30vw, 95vw"{% endcapture %}
-            {% include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=profile.image %}
-          {% endif %}
-          {% if profile.more_info %}
-            <div class="more-info">{{ profile.more_info }}</div>
-          {% endif %}
-        </div>
+<section>
+  <h2 class="h4 mb-4">Principal Investigator</h2>
+  <div class="d-flex flex-column flex-sm-row align-items-start">
+    <img
+      class="rounded mr-sm-4 mb-3"
+      src="{{ '/assets/img/prof_shin.jpeg' | relative_url }}"
+      width="148"
+      height="190"
+      alt="Seungjun Shin"
+    >
+    <div>
+      <h3 class="h5 font-weight-bold">Seungjun Shin <span lang="ko">(신승준)</span></h3>
+      <p class="mb-2">
+        Assistant Professor<br>
+        Division of Artificial Intelligence Engineering<br>
+        Sookmyung Women’s University
+      </p>
+      <p class="mb-2"><a href="mailto:seungjun@sookmyung.ac.kr">seungjun@sookmyung.ac.kr</a></p>
+      <a href="{{ '/professor/' | relative_url }}">Full Profile</a>
+      · <a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a>
+    </div>
+  </div>
+</section>
 
-        <div class="clearfix">
-          {% if profile.content %}
-            {% capture profile_content %}{% include_relative {{ profile.content }} %}{% endcapture %}
-            {{ profile_content | markdownify }}
-          {% else %}
-            {{ content }}
-          {% endif %}
-        </div>
+{% if page.undergraduates.size > 0 %}
+  <hr class="my-4">
+  <section>
+    <h2 class="h4 mb-4">Undergraduate Researchers</h2>
+    <ul class="row list-unstyled">
+      {% for student in page.undergraduates %}
+        <li class="col-sm-6 col-lg-4 mb-3">
+          <h3 class="h5">{{ student.name | escape }}</h3>
+        </li>
       {% endfor %}
-    {% endif %}
-  </article>
-</div>
+    </ul>
+  </section>
+{% endif %}

@@ -2,7 +2,7 @@
 layout: page
 title: "Professor"
 permalink: /professor/
-nav: true
+nav: false
 nav_order: 2
 ---
 
@@ -25,7 +25,7 @@ nav_order: 2
 
   <div style="width: 160px; flex-shrink: 0;">
     {% include figure.liquid 
-       path="assets/img/prof_shin.jpg" 
+       path="assets/img/prof_shin.jpeg"
        class="img-fluid z-depth-1 rounded" 
        alt="Seungjun Shin" %}
   </div>

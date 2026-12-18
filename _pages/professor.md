@@ -67,7 +67,7 @@ nav_order: 2
 <br>
 
 ### **Selected Publications**
-1. <u>J. Lim</u>, **S. Shin**, and S.-E. Kim, "**NEOPrune: Non-rEconstructible Orthogonal Token Pruning for Omni Modal Models**," *ICLR*, 2027. (J. Lim and S. Shin are co-first authors.)
+1. <u>J. Lim</u><sup>&#42;</sup>, **S. Shin**<sup>&#42;</sup>, and S.-E. Kim<sup>†</sup>, "**NEOPrune: Non-rEconstructible Orthogonal Token Pruning for Omni Modal Models**," *ICLR*, 2027. (<sup>&#42;</sup> Co-first authors, <sup>†</sup> Corresponding author)
 2. **S. Shin**, J. Oh, and D. Oh, "**OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference**," *ICML*, 2025.
 3. **S. Shin**, <u>S. Kim</u>, and D. Oh, "**Efficient Neural Video Representation with Temporally Coherent Modulation**," *ECCV*, 2024. <span class="badge badge-warning">Oral</span>
 
@@ -90,14 +90,18 @@ nav_order: 2
 
 ### **Patents**
 
-**[Granted]**
-* **US 12,536,765**: Method and apparatus for extracting the region of interest (2026)
-* **US 12,229,965**: Image segmentation method and device (2025)
-* **KR 102072757B1**: Heterogeneous sensor information fusion using deep learning (2020)
+**Granted Patents**
 
-**[Selected Applications]**
-* **LLM Optimization**: Memory reduction, Model compression, and Cache optimization (*US 19/222,336, KR 10-2025-0051613, KR 10-2025-0047503*)
-* **Position Encoding**: Electronic device augmenting position information of tokens (*US 19/262,902*)
-* **Neural Representation**: Implicit neural video representation apparatus (*US 18/679,066*)
+- **US 12,720,083 B2** (2026): Apparatus and method for implicit neural video representation
+- **US 12,536,765 B2** (2026): Method and apparatus with region of interest extraction
+- **US 12,229,965 B2** (2025), **EP 4,125,054 B1** (2026), **JP 7,948,512 B2** (2026): Image segmentation method and device (one patent family)
+- **KR 10-2072757 B1** (2020): Deep learning-based sensor information fusion
+
+**Selected Published Patent Applications**
+
+- **US 2026/0228532 A1**: KV cache data compression for transformer-based language models
+- **US 2026/0178621 A1**: Token position information augmentation
+- **US 2026/0119874 A1**: Large language model compression
+- **US 2026/0087348 A1**: Memory usage reduction for large language models
 
 <br>

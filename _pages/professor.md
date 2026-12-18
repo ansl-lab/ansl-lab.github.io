@@ -1,114 +1,110 @@
 ---
+meta_description: "Explore Seungjun Shin’s research, publications, industry experience, patents, and awards at the AI-Native Systems Lab."
 layout: page
-title: "Professor"
+title: "Seungjun Shin, Ph.D."
+hide_header: true
 permalink: /professor/
 nav: false
 nav_order: 2
 ---
 
-<div style="display: flex; align-items: flex-start; gap: 30px; margin-bottom: 20px;">
-  <div style="flex: 1;">
-    <h1 style="margin-top: 0;"><strong>Seungjun Shin (신승준)</strong></h1>
-    <p style="font-size: 1.15rem; margin-bottom: 8px;">
-      Assistant Professor | <strong>AI-Native Systems Lab (ANSL)</strong>
+<header class="d-flex flex-column flex-md-row align-items-center text-center text-md-left">
+  <img class="rounded mb-3 mb-md-0 mr-md-4" src="{{ '/assets/img/prof_shin.jpeg' | relative_url }}" width="154" height="198" alt="Seungjun Shin">
+  <div>
+    <h1 class="h3 font-weight-bold mb-2">{{ page.title }} <small class="text-nowrap" lang="ko">(신승준)</small></h1>
+    <p class="mb-1">Assistant Professor<span class="d-none d-md-inline"> · </span><a class="d-block d-md-inline text-nowrap" href="{{ '/' | relative_url }}">AI-Native Systems Lab (ANSL)</a></p>
+    <p class="mb-2">
+      Division of Artificial Intelligence Engineering<br>
+      Sookmyung Women’s University
     </p>
-    <p style="margin-bottom: 15px;">
-      Division of Artificial Intelligence Engineering, Sookmyung Women's University
-    </p>
-    <p style="margin-bottom: 5px;">
-      <strong>Email:</strong> <a href="mailto:seungjun@sookmyung.ac.kr">seungjun@sookmyung.ac.kr</a>
-    </p>
-    <p style="margin-bottom: 5px;">
-      <a href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a> ·
+    <p class="mb-1">
+      <a href="mailto:seungjun@sookmyung.ac.kr" aria-label="Email Seungjun Shin at seungjun@sookmyung.ac.kr">Email</a> ·
+      <a class="text-nowrap" href="https://scholar.google.com/citations?hl=ko&amp;user={{ site.data.socials.scholar_userid }}">Google Scholar</a> ·
       <a href="https://www.linkedin.com/in/{{ site.data.socials.linkedin_username }}/">LinkedIn</a>
     </p>
-    <p>
-      <strong>Office:</strong> 수련교수회관 314호, Sookmyung Women's University
-    </p>
+    <p class="mb-0">Office: <span lang="ko">수련교수회관 314호</span></p>
   </div>
+</header>
 
-  <div style="width: 160px; flex-shrink: 0;">
-    {% include figure.liquid 
-       path="assets/img/prof_shin.jpeg"
-       class="img-fluid z-depth-1 rounded" 
-       alt="Seungjun Shin" %}
-  </div>
+<div class="professor-profile">
+  <section>
+    <h2 id="research">Research</h2>
+    <div>
+      <p>Seungjun Shin leads the AI-Native Systems Lab at Sookmyung Women’s University. He studies how to reduce the computation and memory needed to run language and multimodal models. His research also covers video representation, neural compression, and signal processing.</p>
+      <nav aria-label="Profile sections">
+        <a href="#selected-publications">Publications</a>
+        <a href="#experience">Experience</a>
+        <a href="#education">Education</a>
+        <a href="#patents">Patents</a>
+        <a href="#honors">Honors</a>
+      </nav>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="selected-publications">Selected Publications</h2>
+    <div class="publications">
+      <p class="author-key">
+        <span><sup>*</sup> Equal contribution</span>
+        <span><sup>†</sup> Corresponding author</span>
+      </p>
+      {% bibliography --query @*[profile=true] --group_by none %}
+      <a href="{{ '/publications/' | relative_url }}">View all publications →</a>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="experience">Professional Experience</h2>
+    <dl>
+      <dt>Sookmyung Women’s University</dt>
+      <dd>Assistant Professor</dd>
+      <dt>TwelveLabs</dt>
+      <dd>Research Scientist · Video-language models</dd>
+      <dt>Samsung Electronics (SAIT / S.LSI)</dt>
+      <dd>AI Researcher · Autonomous driving, neural codecs, and AI systems</dd>
+      <dt>LG Display</dt>
+      <dd>AI Researcher · AI Algorithm Task</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2 id="education">Education</h2>
+    <dl>
+      <dt>POSTECH</dt>
+      <dd>Ph.D. in Electrical Engineering (Integrated M.S./Ph.D.)<br>Advised by Woo-Jin Song</dd>
+      <dt>POSTECH</dt>
+      <dd>B.S. in Electrical Engineering</dd>
+    </dl>
+  </section>
+
+  <section>
+    <h2 id="patents">Patents</h2>
+    <div>
+      <h3>Granted Patents</h3>
+      <ul>
+        <li>Apparatus and method for implicit neural video representation<br><strong>US 12,720,083 B2</strong> (2026)</li>
+        <li>Method and apparatus with region of interest extraction<br><strong>US 12,536,765 B2</strong> (2026)</li>
+        <li>Image segmentation method and device (one patent family)<br>
+          <strong>US 12,229,965 B2</strong> (2025) · <strong>EP 4,125,054 B1</strong> (2026) · <strong>JP 7,948,512 B2</strong> (2026)
+        </li>
+        <li>Deep learning-based sensor information fusion<br><strong>KR 10-2072757 B1</strong> (2020)</li>
+      </ul>
+      <h3>Selected Published Patent Applications</h3>
+      <ul>
+        <li>KV cache data compression for transformer-based language models<br><strong>US 2026/0228532 A1</strong></li>
+        <li>Token position information augmentation<br><strong>US 2026/0178621 A1</strong></li>
+        <li>Large language model compression<br><strong>US 2026/0119874 A1</strong></li>
+        <li>Memory usage reduction for large language models<br><strong>US 2026/0087348 A1</strong></li>
+      </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2 id="honors">Honors &amp; Awards</h2>
+    <ul>
+      <li><strong>Samsung Best Paper Award</strong><br>Bronze Prize (2025) · Silver Prize (2020)</li>
+      <li><strong>Continual Learning Challenge for CVPR Workshop</strong><br>1st Place, Supervised Learning Track (2021)</li>
+      <li><strong>Dongbu Cultural Foundation Scholarship</strong><br>2010 and 2011</li>
+    </ul>
+  </section>
 </div>
-
-<br>
-
----
-
-<br>
-
-
-### **Education**
-
-| Organization | Degree |
-| :--- | :--- |
-| **POSTECH** | Ph.D. in Electrical Engineering (Integrated M.S./Ph.D.) <br> *Advisor: Woo-Jin Song* |
-| **POSTECH** | B.S. in Electrical Engineering |
-
-<br>
-
----
-
-<br>
-
-### **Experience**
-
-| Organization | Role |
-| :--- | :--- |
-| **Sookmyung Women's University** | Assistant Professor |
-| **TwelveLabs** | Research Scientist (Video Language model) |
-| **Samsung Electronics (SAIT / S.LSI)** | AI Researcher (Autonomous Driving / Neural Codec / AI System) |
-| **LG Display** | AI Researcher (AI Algorithm Task) |
-
-<br>
-
----
-
-<br>
-
-### **Selected Publications**
-1. J. Lim<sup>&#42;</sup>, **S. Shin**<sup>&#42;</sup>, and S.-E. Kim<sup>†</sup>, "**NEOPrune: Non-rEconstructible Orthogonal Token Pruning for Omni Modal Models**," *ICLR*, 2027.
-2. C. Baek, **S. Shin**<sup>†</sup>, and K. Kong<sup>†</sup>, "**RestoreKV: Recovering Full-Cache Behavior Under Aggressive Query-Agnostic KV Cache Eviction**," *arXiv preprint* [arXiv:2608.01247](https://arxiv.org/abs/2608.01247), 2026. <a class="badge badge-warning" href="https://huggingface.co/spaces/nvidia/kvpress-leaderboard">🏆 1st Place · NVIDIA KVPress</a>
-3. **S. Shin**<sup>†</sup>, J. Oh, and D. Oh, "**OrthoRank: Token Selection via Sink Token Orthogonality for Efficient LLM Inference**," *ICML*, 2025.
-4. **S. Shin**<sup>&#42;†</sup>, S. Kim<sup>&#42;</sup>, and D. Oh, "**Efficient Neural Video Representation with Temporally Coherent Modulation**," *ECCV*, 2024. <span class="badge badge-warning">Oral</span>
-
-<small><sup>&#42;</sup> Equal contribution &nbsp; · &nbsp; <sup>†</sup> Corresponding author</small>
-
-<br>
-
----
-
-<br>
-
-### **Honors & Awards**
-* **Samsung Best Paper Award**: Bronze Prize (2025), Silver Prize (2020)
-* **Continual Learning Challenge for CVPR Workshop**: 1st Place (Supervised Learning Track, 2021)
-* **Dongbu Cultural Foundation Scholarship** (2010, 2011)
-
-<br>
-
----
-
-<br>
-
-### **Patents**
-
-**Granted Patents**
-
-- **US 12,720,083 B2** (2026): Apparatus and method for implicit neural video representation
-- **US 12,536,765 B2** (2026): Method and apparatus with region of interest extraction
-- **US 12,229,965 B2** (2025), **EP 4,125,054 B1** (2026), **JP 7,948,512 B2** (2026): Image segmentation method and device (one patent family)
-- **KR 10-2072757 B1** (2020): Deep learning-based sensor information fusion
-
-**Selected Published Patent Applications**
-
-- **US 2026/0228532 A1**: KV cache data compression for transformer-based language models
-- **US 2026/0178621 A1**: Token position information augmentation
-- **US 2026/0119874 A1**: Large language model compression
-- **US 2026/0087348 A1**: Memory usage reduction for large language models
-
-<br>

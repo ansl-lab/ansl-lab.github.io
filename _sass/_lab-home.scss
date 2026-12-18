@@ -1,16 +1,4 @@
-body:has(.lab-home) {
-  --global-theme-color: #123e69;
-  --global-hover-color: #12598e;
-}
-
-html[data-theme="dark"] body:has(.lab-home) {
-  --global-theme-color: #9bcfff;
-  --global-hover-color: #cbe6ff;
-}
-
 .lab-home {
-  max-width: 68rem;
-  margin: auto;
   padding-bottom: 2rem;
   line-height: 1.55;
 
@@ -79,11 +67,6 @@ html[data-theme="dark"] body:has(.lab-home) {
     }
   }
 
-  .news td,
-  .news th {
-    color: var(--global-text-color);
-  }
-
   #join-us p {
     max-width: 52rem;
     overflow-wrap: anywhere;
@@ -92,16 +75,6 @@ html[data-theme="dark"] body:has(.lab-home) {
   @media (max-width: 767px) {
     .lab-grid {
       grid-template-columns: 1fr;
-    }
-
-    .news tr {
-      display: grid;
-      margin-bottom: 1rem;
-    }
-
-    .news th {
-      white-space: nowrap;
-      font-size: 0.875rem;
     }
   }
 }

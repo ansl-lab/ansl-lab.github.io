@@ -1,4 +1,5 @@
 ---
+meta_title: "Activation steering paper accepted by IEEE Signal Processing Letters"
 layout: post
 date: 2026-08-10
 inline: true

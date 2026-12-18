@@ -1,4 +1,5 @@
 ---
+meta_description: "Explore ANSL research projects on industrial inspection, X-ray image stitching, and memory-efficient inference for long-context language models."
 layout: page
 title: Projects
 permalink: /research-projects/

@@ -1,4 +1,5 @@
 ---
+meta_title: "AI-Native Systems Lab (ANSL) | Sookmyung Women’s University"
 layout: default
 title: About
 permalink: /

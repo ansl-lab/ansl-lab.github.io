@@ -259,3 +259,27 @@ ul.task-list input[type="checkbox"] {
 .d2h-diff-table {
   position: relative;
 }
+
+// Shared by the home page and the full news archive.
+.news {
+  .table {
+    color: var(--global-text-color);
+  }
+
+  th {
+    white-space: nowrap;
+    width: 20%;
+  }
+
+  @media (max-width: 767px) {
+    tr {
+      display: grid;
+      margin-bottom: 1rem;
+    }
+
+    th {
+      width: auto;
+      font-size: 0.875rem;
+    }
+  }
+}

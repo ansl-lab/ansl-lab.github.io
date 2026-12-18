@@ -1,0 +1,74 @@
+.professor-profile {
+  margin-top: 2rem;
+
+  > section {
+    display: grid;
+    grid-template-columns: 24% minmax(0, 1fr);
+    padding: 2rem 0;
+    border-top: 1px solid var(--global-divider-color);
+
+    > h2 {
+      color: var(--global-theme-color);
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0 1.5rem 0 0;
+      text-wrap: balance;
+    }
+
+    > div > h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      margin-bottom: 1rem;
+    }
+  }
+
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    font-weight: 500;
+  }
+
+  .publications,
+  .author-key,
+  dl,
+  ul {
+    margin: 0;
+  }
+
+  ol.bibliography {
+    margin-bottom: 1.25rem;
+  }
+
+  ul {
+    padding: 0;
+    list-style: none;
+
+    + h3 {
+      margin-top: 2rem;
+    }
+  }
+
+  ul > li + li,
+  dd + dt {
+    margin-top: 1rem;
+  }
+
+  dd {
+    margin: 0;
+  }
+
+  #patents + div strong {
+    font-size: 0.9rem;
+    font-weight: 500;
+    white-space: nowrap;
+  }
+
+  @media (max-width: 767px) {
+    > section {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 1rem;
+      padding: 1.5rem 0;
+    }
+  }
+}

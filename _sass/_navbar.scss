@@ -5,10 +5,16 @@
 @use "variables" as v;
 
 .navbar {
+  padding-inline: 0;
+
   box-shadow: none;
   border-bottom: 1px solid var(--global-divider-color);
   background-color: var(--global-bg-color);
   opacity: 0.95;
+
+  > .container {
+    padding-inline: 15px;
+  }
 }
 
 .navbar .dropdown-menu,

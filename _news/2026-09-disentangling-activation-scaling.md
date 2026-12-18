@@ -1,4 +1,5 @@
 ---
+meta_title: "Activation scaling paper published in IEEE Access"
 layout: post
 date: 2026-09-01
 date_format: "%b %Y"

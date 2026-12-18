@@ -3,19 +3,18 @@
 # -----------------------------------------------------------------------------
 
 title: "AI-Native Systems Lab"
-first_name: "Seungjun"         
-middle_name: ""                
-last_name: "Shin"              
+first_name: "Seungjun"
+middle_name: ""
+last_name: "Shin"
 contact_note: "Feel free to reach out via email for research collaborations."
-description: > 
-  **AI-Native Systems Lab (ANSL)** at Sookmyung Women's University. 
-  We architect the future of intelligence, focusing on LLM optimization and AI-Native systems.
+description: >-
+  Led by Prof. Seungjun Shin, ANSL at Sookmyung Women’s University studies efficient LLM inference, multimodal AI, and signal processing.
 footer_text: >
   Powered by <a href="https://jekyllrb.com/" target="_blank">Jekyll</a> with <a href="https://github.com/alshedivat/al-folio">al-folio</a> theme.
   Hosted by <a href="https://pages.github.com/" target="_blank">GitHub Pages</a>.
 keywords: AI-Native, LLM Compression, Systems Engineering, Sookmyung Women's University
-lang: en 
-icon: 🚀
+lang: en
+icon: ansl/favicon.svg
 url: https://ansl-lab.github.io # the base hostname & protocol for your site
 baseurl: "" # the subpath of your site, e.g. /blog/. Leave blank for root
 last_updated: false # set to true if you want to display last updated in the footer
@@ -59,16 +58,17 @@ posts_in_search: false
 bib_search: false
 
 # Dimensions
-max_width: 1200px
+max_width: 1118px # 1088px of content plus two 15px Bootstrap gutters
 
 # -----------------------------------------------------------------------------
 # Open Graph & Schema.org
 # -----------------------------------------------------------------------------
 # Display links to the page with a preview object on social media.
 # see https://schema.org/docs/faq.html for more information
-serve_og_meta: false # Include Open Graph meta tags in the HTML head
+serve_og_meta: true # Include Open Graph meta tags in the HTML head
 serve_schema_org: false # Include Schema.org in the HTML head
-og_image: # The site-wide (default for all links) Open Graph preview image
+og_image: /assets/img/ansl/share.png
+og_image_alt: AI-Native Systems Lab (ANSL) at Sookmyung Women’s University
 
 # -----------------------------------------------------------------------------
 # Analytics and search engine verification
@@ -96,7 +96,7 @@ lsi: false # produce an index for related posts
 
 # Pagination
 pagination:
-  enabled: true
+  enabled: false
 
 related_blog_posts:
   enabled: true
@@ -126,17 +126,7 @@ disqus_shortname: al-folio # put your disqus shortname
 # If you have blog posts published on medium.com or other external sources,
 # you can display them in your blog by adding a link to the RSS feed.
 # Optional: Set default categories and tags for posts from each source.
-external_sources:
-  - name: medium.com
-    rss_url: https://medium.com/@al-folio/feed
-    categories: [external-posts]
-    tags: [medium]
-  - name: Google Blog
-    posts:
-      - url: https://blog.google/technology/ai/google-gemini-update-flash-ai-assistant-io-2024/
-        published_date: 2024-05-14
-    categories: [external-posts]
-    tags: [google]
+external_sources: []
 
 # -----------------------------------------------------------------------------
 # Newsletter
@@ -152,15 +142,9 @@ newsletter:
 # -----------------------------------------------------------------------------
 
 collections:
-  books:
-    output: true
   news:
     defaults:
       layout: post
-    output: true
-  projects:
-    output: true
-  teachings:
     output: true
 
 # -----------------------------------------------------------------------------
@@ -183,6 +167,13 @@ kramdown:
 # Includes & excludes
 include: ["_pages", "_scripts"]
 exclude:
+  - AGENTS.md
+  - ANALYTICS.md
+  - CLAUDE.md
+  - QUICKSTART.md
+  - SEO.md
+  - TROUBLESHOOTING.md
+  - requirements.txt
   - bin/
   - CONTRIBUTING.md
   - CUSTOMIZE.md
@@ -197,7 +188,20 @@ exclude:
   - lighthouse_results/
   - package.json
   - package-lock.json
+  # Keep al-folio examples out of the public site and sitemap.
   - _pages/about_einstein.md
+  - _pages/blog.md
+  - _pages/books.md
+  - _pages/cv.md
+  - _pages/dropdown.md
+  - _pages/projects.md
+  - _pages/repositories.md
+  - _posts/
+  - assets/html/relativity.html
+  - assets/json/resume.json
+  - assets/json/table_data.json
+  - assets/jupyter/
+  - assets/pdf/example_pdf.pdf
   - purgecss.config.js
   - README.md
   - readme_preview/
@@ -259,15 +263,7 @@ terser:
 # Jekyll Archives
 # -----------------------------------------------------------------------------
 
-jekyll-archives:
-  posts:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
-    permalinks:
-      year: "/blog/:year/"
-      tags: "/blog/:type/:name/"
-      categories: "/blog/:type/:name/"
-  books:
-    enabled: [year, tags, categories] # enables year, tag and category archives (remove if you need to disable one of them).
+jekyll-archives: {}
 
 display_tags: ["formatting", "images", "links", "math", "code", "blockquotes"] # these tags will be displayed on the front page of your blog
 display_categories: ["external-services"] # these categories will be displayed on the front page of your blog
@@ -334,6 +330,7 @@ filtered_bibtex_keywords:
     paper,
     poster,
     preview,
+    profile,
     selected,
     slides,
     supp,

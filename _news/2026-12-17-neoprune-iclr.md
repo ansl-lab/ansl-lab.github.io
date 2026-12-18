@@ -1,4 +1,5 @@
 ---
+meta_title: "NEOPrune accepted at ICLR 2027"
 layout: post
 date: 2026-12-17
 inline: true

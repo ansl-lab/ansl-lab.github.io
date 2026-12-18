@@ -1,4 +1,5 @@
 ---
+meta_title: "Neural Weight Compression for Language Models accepted at an ICML 2026 workshop"
 layout: post
 date: 2026-06-01
 inline: true

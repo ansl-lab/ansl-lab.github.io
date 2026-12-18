@@ -8,6 +8,14 @@ nav_order: 4
 calendar: true
 ---
 
+## **Fall 2026**
+
+---
+
+### **Network (네트워크)**
+
+### **Adaptive Signal and System Theory (적응 신호 및 시스템 이론)**
+
 ## **Spring 2026**
 
 ---

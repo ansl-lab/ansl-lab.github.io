@@ -9,12 +9,12 @@ ninja.data = [{
     handler: () => {
       window.location.href = "/";
     },
-  },{id: "nav-professor",
-          title: "Professor",
+  },{id: "nav-people",
+          title: "People",
           description: "",
           section: "Navigation",
           handler: () => {
-            window.location.href = "/professor/";
+            window.location.href = "/people/";
           },
         },{id: "nav-publications",
           title: "Publications",

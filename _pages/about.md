@@ -14,32 +14,6 @@ announcements:
     <p>Directed by <a href="{{ '/professor/' | relative_url }}">Prof. Seungjun Shin</a></p>
   </header>
 
-  <section>
-    <h2>Featured Research</h2>
-    <div class="lab-grid">
-      <article>
-        <a class="figure-link" href="{{ '/assets/img/ansl/neoprune.png' | relative_url }}" target="_blank" rel="noopener">
-          <img src="{{ '/assets/img/ansl/neoprune.png' | relative_url }}" alt="Video frames showing tokens retained by OmniZip, DASH and NEOPrune alongside a plot of WorldSense accuracy versus prefill time.">
-        </a>
-        <h3>NEOPrune <span>ICLR 2027</span></h3>
-        <p>Training-free token pruning for efficient multimodal inference.</p>
-        <div><a href="https://openreview.net/pdf?id=S6pZLDnnka">Paper</a></div>
-      </article>
-      <article>
-        <a class="figure-link" href="{{ '/assets/img/ansl/restorekv.png' | relative_url }}" target="_blank" rel="noopener">
-          <img src="{{ '/assets/img/ansl/restorekv.png' | relative_url }}" alt="Qwen3-8B benchmark comparing RULER-4K accuracy at three KV cache compression ratios and compression time for KVzip and RestoreKV variants.">
-        </a>
-        <h3>RestoreKV <span>arXiv Preprint</span></h3>
-        <p>Recovering full-cache performance under aggressive KV cache eviction.</p>
-        <div>
-          <a href="https://arxiv.org/abs/2608.01247">Paper</a> ·
-          <a href="https://paper.pnu-cvsp.com/RestoreKV/">Project</a> ·
-          <a href="https://huggingface.co/spaces/nvidia/kvpress-leaderboard">1st Place, NVIDIA KVPress</a>
-        </div>
-      </article>
-    </div>
-  </section>
-
   <section id="research">
     <h2>Research Areas</h2>
     <div class="lab-grid">
@@ -60,6 +34,18 @@ announcements:
         <p>Industrial anomaly detection, neural codecs, and AI-native communications</p>
       </div>
     </div>
+  </section>
+
+  <section id="research-projects">
+    <h2>Research Projects</h2>
+    <dl>
+      <dt>Developing models to detect abnormal grain growth (AGG) and cracks in carburized steel</dt>
+      <dd>Korea Institute of Materials Science</dd>
+      <dt>Advising on the development of X-ray image stitching software</dt>
+      <dd>Pohang Accelerator Laboratory</dd>
+      <dt>Reducing memory use in long-context LLM inference through adaptive KV cache restoration</dt>
+      <dd>National Research Foundation of Korea</dd>
+    </dl>
   </section>
 
   <section>

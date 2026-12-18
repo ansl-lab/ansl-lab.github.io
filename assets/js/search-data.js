@@ -23,6 +23,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
+        },{id: "nav-research-projects",
+          title: "Research Projects",
+          description: "",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research-projects/";
+          },
         },{id: "nav-teaching",
           title: "Teaching",
           description: "Courses taught at Sookmyung Women&#39;s University.",

@@ -23,8 +23,8 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/publications/";
           },
-        },{id: "nav-research-projects",
-          title: "Research Projects",
+        },{id: "nav-projects",
+          title: "Projects",
           description: "",
           section: "Navigation",
           handler: () => {
@@ -53,6 +53,9 @@ ninja.data = [{
           description: "",
           section: "News",},{id: "news-our-paper-restorekv-recovering-full-cache-behavior-under-aggressive-query-agnostic-kv-cache-eviction-is-now-available-on-arxiv-as-a-preprint-and-is-currently-ranked-1st-on-the-nvidia-kvpress-leaderboard",
           title: 'Our paper, “RestoreKV: Recovering Full-Cache Behavior Under Aggressive Query-Agnostic KV Cache Eviction,” is...',
+          description: "",
+          section: "News",},{id: "news-prof-seungjun-shin-s-paper-disentangling-activation-scaling-from-layer-wise-learning-rate-reweighting-at-the-final-representation-boundary-was-published-in-ieee-access",
+          title: 'Prof. Seungjun Shin’s paper, “Disentangling Activation Scaling From Layer-Wise Learning-Rate Reweighting at the...',
           description: "",
           section: "News",},{id: "news-our-paper-neoprune-non-reconstructible-orthogonal-token-pruning-for-omni-modal-models-has-been-accepted-to-iclr-2027",
           title: 'Our paper, “NEOPrune: Non-rEconstructible Orthogonal Token Pruning for Omni Modal Models,” has been...',
